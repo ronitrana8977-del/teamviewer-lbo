@@ -1,0 +1,90 @@
+PASS module 'Deal Dashboard' loads | title='Deal Dashboard' exc=0 nav=9
+PASS module 'Company Financials' loads | title='Company Financials' exc=0 nav=9
+PASS module 'Operating Model' loads | title='Operating Model' exc=0 nav=9
+PASS module 'Transaction Assumptions' loads | title='Transaction Assumptions' exc=0 nav=9
+PASS module 'Sources & Uses' loads | title='Sources & Uses' exc=0 nav=9
+PASS module 'Debt Schedule' loads | title='Debt Schedule' exc=0 nav=9
+PASS module 'LBO Returns' loads | title='LBO Returns' exc=0 nav=9
+PASS module 'Sensitivity Analysis' loads | title='Sensitivity Analysis' exc=0 nav=9
+PASS module 'Investment Committee Summary' loads | title='Investment Committee Summary' exc=0 nav=9
+PASS sidebar click navigates to Company Financials
+PASS tab 'Income statement' renders tables | grids rowcounts=['21', '8']
+PASS tab 'Income statement' source links are official PDFs | 5 links
+PASS Income statement shows 2 charts | charts=2
+PASS tab 'Balance sheet' renders tables | grids rowcounts=['40', '7', '7']
+PASS tab 'Balance sheet' source links are official PDFs | 10 links
+PASS tab 'Cash flow' renders tables | grids rowcounts=['26', '5']
+PASS tab 'Cash flow' source links are official PDFs | 10 links
+PASS tab 'Company measures (non-IFRS)' renders tables | grids rowcounts=['14', '5', '6']
+PASS tab 'Company measures (non-IFRS)' source links are official PDFs | 6 links
+PASS Company measures shows net leverage table | grids=['14', '5', '6']
+PASS tab 'Segments' renders tables | grids rowcounts=['8']
+PASS tab 'Segments' source links are official PDFs | 6 links
+PASS tab 'Pro forma' renders tables | grids rowcounts=['9']
+PASS tab 'Pro forma' source links are official PDFs | 2 links
+PASS tab 'Validation' renders tables | grids rowcounts=['155']
+PASS tab 'Data & sources' renders tables | grids rowcounts=['569']
+PASS validation filter 'PASS' | rowcount=155 (all=155)
+PASS validation filter 'FAIL' | rowcount=2 (all=155)
+PASS validation filter 'All' | rowcount=155 (all=155)
+PASS basis filter 'Pro forma' narrows data table | before=['569'] after=['16']
+PASS statement filter 'KPI' narrows data table | rowcount=['48'] expected=48
+PASS status filter 'UNAVAILABLE' narrows data table | rowcount=['11'] expected=11
+PASS fiscal_year filter 'FY2025' narrows data table | rowcount=['117'] expected=117
+PASS Operating Model shows FY2026E revenue 738.3
+PASS Operating Model tab 'FY2026E build' renders
+PASS Operating Model tab 'Projection' renders
+PASS Operating Model tab 'EBITDA measures and SBC' renders
+PASS Operating Model tab 'Charts' renders
+PASS Operating Model tab 'Scenario comparison' renders
+PASS Operating Model tab 'Assumptions' renders
+PASS Operating Model tab 'Formulas and checks' renders
+PASS Operating Model charts render (3)
+PASS scenario switch to Downside updates FY2026E revenue (734.5)
+PASS scenario selection persists across pages (sidebar navigation)
+PASS Sources & Uses balances with 9/9 validations (Base, 4.0x)
+PASS liability register and pro forma opening balance sheet render
+PASS financing case 4.5x recalculates (equity €354.6m) with warnings
+PASS financing case 5.0x recalculates (equity €200.6m) with warnings
+PASS Transaction page shows EV 1,684.7 and FD shares
+PASS Transaction tab 'Price and shares' renders
+PASS Transaction tab 'Net debt' renders
+PASS closing net debt is labelled PROJECTED
+PASS Q3 lease balance flagged UNAVAILABLE, not taken from the 35.9 residual
+PASS lease roll-forward, component reconciliation and FCFE sensitivity render
+PASS Transaction tab 'Enterprise value' renders
+PASS Transaction tab 'Financing' renders
+PASS Transaction tab 'Assumptions' renders
+PASS Transaction tab 'Sourced data' renders
+PASS Transaction tab 'Checks' renders
+PASS editing the offer premium in the browser recalculates the price (€6.132)
+PASS the edit flows to Sources & Uses (equity changes, still 9/9)
+PASS reset restores the defaults (€5.913)
+PASS Deal Dashboard shows live KPIs (EV, leverage, equity, IRR, MOIC)
+PASS Deal Dashboard shows 5 charts | charts=5
+PASS dashboard follows the financing case (5.0x: equity €200.6m)
+PASS Debt Schedule renders (opening debt €1,269.9m)
+PASS Debt Schedule tab 'Schedule' renders
+PASS Debt Schedule tab 'Interest' renders
+PASS Debt Schedule tab 'Credit statistics' renders
+PASS Debt Schedule tab 'Charts' renders
+PASS Debt Schedule tab 'Method and checks' renders
+PASS switching off voluntary prepayment changes debt at exit
+PASS switching it back restores €317.5m at exit
+PASS LBO Returns renders IRR 28.6% / MOIC 3.51x
+PASS Returns tab 'Exit and returns' renders
+PASS Returns tab 'Value creation' renders
+PASS Returns tab 'Operating performance' renders
+PASS Returns tab 'All cases' renders
+PASS Returns tab 'Cash flows and IRR check' renders
+PASS Returns tab 'Checks' renders
+PASS editing the exit multiple in the browser recalculates returns
+PASS Sensitivity follows the edited exit multiple (6.30x)
+PASS Sensitivity tab 'Entry vs exit multiple' shows IRR and MOIC grids | grids=2
+PASS Sensitivity tab 'EBITDA growth vs exit multiple' shows IRR and MOIC grids | grids=2
+PASS Sensitivity tab 'Leverage vs exit multiple' shows IRR and MOIC grids | grids=2
+PASS Sensitivity tab 'Operating scenarios' shows IRR and MOIC grids | grids=4
+PASS IC Summary renders all 12 sections and the hypothetical disclaimer
+PASS no JavaScript errors
+
+88/88 UI checks passed

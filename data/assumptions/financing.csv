@@ -1,0 +1,27 @@
+id,label,unit,type,lev_4_0x,lev_4_5x,lev_5_0x,calibration
+total_leverage,Total opening leverage (new funded debt / FY2026E Company Adjusted EBITDA),x,USER,4.0,4.5,5.0,Your three cases
+notes_multiple,Senior secured notes,x,ASSUMPTION,1.0,1.0,1.0,Hypothetical
+rcf_commitment,Revolver commitment (undrawn),EUR m,ASSUMPTION,150,150,150,Hypothetical
+rcf_drawn,Revolver drawn at closing,EUR m,ASSUMPTION,0,0,0,Hypothetical
+euribor,3-month EURIBOR (flat),ratio,ASSUMPTION,0.0225,0.0225,0.0225,Hypothetical; 0% floor
+tlb_margin,TLB margin,ratio,ASSUMPTION,0.0375,0.0400,0.0450,Hypothetical
+tlb_floor,TLB EURIBOR floor,ratio,ASSUMPTION,0.0,0.0,0.0,Hypothetical
+notes_coupon,Senior secured notes fixed coupon,ratio,ASSUMPTION,0.0725,0.0775,0.0850,Hypothetical
+rcf_margin,Revolver margin when drawn,ratio,ASSUMPTION,0.035,0.035,0.035,Hypothetical
+tlb_fee,TLB upfront fee,ratio,ASSUMPTION,0.02,0.02,0.02,Hypothetical
+tlb_oid,TLB original issue discount,ratio,ASSUMPTION,0.01,0.01,0.01,Hypothetical (issued at 99.0)
+notes_fee,Notes upfront fee,ratio,ASSUMPTION,0.02,0.02,0.02,Hypothetical
+notes_oid,Notes original issue discount,ratio,ASSUMPTION,0.0,0.0,0.0,Hypothetical (par)
+rcf_fee,Revolver upfront fee (on commitment),ratio,ASSUMPTION,0.01,0.01,0.01,Hypothetical
+rcf_commitment_fee,Revolver commitment fee (share of margin),ratio,ASSUMPTION,0.35,0.35,0.35,Hypothetical
+tlb_amortisation,TLB mandatory amortisation (share of original principal a year),ratio,ASSUMPTION,0.01,0.01,0.01,Hypothetical
+cash_sweep,TLB excess cash flow sweep (above 3.5x),ratio,ASSUMPTION,0.50,0.50,0.50,"Hypothetical; 25% below 3.5x, 0% below 3.0x"
+tlb_maturity_years,TLB maturity,years,ASSUMPTION,7,7,7,Hypothetical (31 Dec 2033)
+notes_maturity_years,Notes maturity,years,ASSUMPTION,8,8,8,"Hypothetical (31 Dec 2034), non-call 2"
+rcf_maturity_years,Revolver maturity,years,ASSUMPTION,6,6,6,Hypothetical (31 Dec 2032)
+cash_sweep_on,Apply the excess cash flow sweep (1 = yes; 0 = no optional prepayment),flag,ASSUMPTION,1,1,1,Optional sweep; switch off to accumulate cash
+sweep_step_high,Leverage above which the full sweep applies,x,ASSUMPTION,3.5,3.5,3.5,Hypothetical (opening net leverage on prior-year Company Adjusted EBITDA)
+sweep_step_low,Leverage below which no sweep applies,x,ASSUMPTION,3.0,3.0,3.0,Hypothetical
+sweep_mid,Sweep between the two steps,ratio,ASSUMPTION,0.25,0.25,0.25,Hypothetical
+cash_interest_rate,Interest earned on cash,ratio,ASSUMPTION,0.01,0.01,0.01,Hypothetical; on opening cash
+voluntary_prepay,Prepay the TLB at par with all cash above the minimum after the sweep (1 = yes),flag,ASSUMPTION,1,1,1,Hypothetical: TLB prepayable at par; notes are non-call and bullet

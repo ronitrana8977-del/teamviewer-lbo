@@ -1,0 +1,25 @@
+id,label,unit,type,value,calibration
+closing_date,Closing date,date,USER,2026-12-31,Your decision
+exit_date,Exit date,date,USER,2031-12-31,Your decision (M2)
+offer_premium,Offer premium on the Xetra reference price,ratio,USER,0.35,Your decision
+rsu_grants_2026,RSUs granted in 2026 (not disclosed),shares,ASSUMPTION,0,Flagged; held at zero until the FY2026 annual report
+rsu_vest_on_coc,Unvested RSUs vest on change of control (1 = yes),flag,ASSUMPTION,1,Plan terms not modelled
+q4_net_borrowings,Q4 2026 net borrowings (+) or repayments (-),EUR m,ASSUMPTION,0,Leaves net debt unchanged; changes loans and cash equally
+q4_payouts,Q4 2026 shareholder payouts (dividends and buybacks),EUR m,ASSUMPTION,0,Zero: no dividend policy and no Q4 buyback announced in the Q3 statement; editable
+q4_other_investing,Q4 2026 other investing outflows,EUR m,ASSUMPTION,0,9M: financial assets 4.3 and acquisitions 1.3 (Q3 p.14)
+lease_additions_9m26,9M 2026 new leases and other lease movements (estimate; not disclosed),EUR m,ASSUMPTION,9.101,0.75 x average implied FY2022-FY2025 additions and other movements of 12.13 a year (closing - opening + principal; Phase 2 dataset)
+q4_lease_principal,Q4 2026 lease principal repaid (inside Q4 FCFE),EUR m,ASSUMPTION,4.392,Run-rate: 9M 2026 capital element 13.177 / 3 (Q3 p.14); FY2025 12.598
+q4_lease_additions,Q4 2026 new leases (estimate),EUR m,ASSUMPTION,3.034,Quarterly average of implied FY2022-FY2025 additions and other movements (12.13 / 4)
+q4_lease_other,Q4 2026 other lease movements (FX; modifications; disposals),EUR m,ASSUMPTION,0,No basis to forecast; editable
+q4_other_fin_liab_change,Q4 2026 change in accrued interest and other loan items,EUR m,ASSUMPTION,0,Held flat to closing; settled at refinancing
+q4_fcfe_haircut,Downside haircut to Q4 2026E FCFE before lease principal,ratio,ASSUMPTION,0,Sensitivity input; 0 = forecast
+accrued_interest_months,Months of accrued interest settled at closing (first loan-items line),months,ASSUMPTION,1,Average rate around 4% (Q3 p.7)
+loan_items_remainder_treatment,Loan carrying-amount items above that interest: 1 settled / 2 retained / 3 excluded / 0 unresolved,code,ASSUMPTION,1,Settled: every loan is repaid at closing so its whole carrying amount is extinguished (A25 p.176-177)
+min_cash,Minimum cash after closing,EUR m,ASSUMPTION,50,Hypothetical
+transaction_cost_pct,Transaction costs,ratio of EV,ASSUMPTION,0.02,Hypothetical
+break_cost_pct,Break costs on fixed-rate Schuldschein and private placements,ratio,ASSUMPTION,0.005,Hypothetical
+equity_warning_pct,Warn when sponsor equity is below this share of sources,ratio,ASSUMPTION,0.20,Design control
+exit_multiple,Exit EV / FY2031E Company Adjusted EBITDA,x,USER,5.3,Default: about the 5.31x entry multiple (no multiple expansion); editable
+exit_cost_pct,Exit transaction costs,ratio of exit EV,ASSUMPTION,0.01,Hypothetical
+interest_cap_pct,Interest deductible up to this share of IFRS EBITDA,ratio,ASSUMPTION,0.30,Simplified German interest barrier (30% of tax EBITDA); no carry-forward modelled
+other_fin_liab_at_exit,Other financial liabilities outstanding at exit (Exoprise earn-out and other),EUR m,ASSUMPTION,11.567,Held at the 30 Sep 2026 balance (Q3 p.13); deducted from exit equity as a debt-like item

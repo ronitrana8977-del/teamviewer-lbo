@@ -1,0 +1,39 @@
+id,label,unit,type,year,downside,base,upside,calibration
+fy26_cc_growth,FY2026 revenue growth vs pro forma 767.5 (constant currency),ratio,ASSUMPTION,FY2026E,-0.020,-0.015,-0.010,Inside guidance of -2% to -1% cc (Q3 p.7-8)
+fy26_fx_pp,FX impact on FY2026 reported growth,ratio,GUIDANCE,FY2026E,-0.023,-0.023,-0.023,Company expectation (Q3 p.8); editable
+fy26_adj_margin,FY2026E Company Adjusted EBITDA margin,ratio,ASSUMPTION,FY2026E,0.425,0.430,0.435,Guidance around 43% (Q3 p.7-8); 9M 43.7%
+q2_smb_share,Q2 2026 SMB share of revenue (Q2 statement not found),ratio,ASSUMPTION,FY2026E,0.681,0.681,0.681,Average of Q1 2026 (68.9%) and Q3 2026 (67.3%) SMB shares
+q4_smb_share,Q4 2026E SMB share of revenue,ratio,ASSUMPTION,FY2026E,0.673,0.673,0.673,Q3 2026 mix: 124.2 / 184.5 (Q3 p.5)
+q4_adjustments_factor,Q4 2026E SBC and special items as a share of 9M,ratio,ASSUMPTION,FY2026E,0.3333,0.3333,0.3333,One third of 9M adjustments of 18.0
+q4_da_factor,Q4 2026E D&A as a share of 9M,ratio,ASSUMPTION,FY2026E,0.3333,0.3333,0.3333,One third of 9M D&A of 40.3
+fy26_recurring_sbc,FY2026E recurring SBC,ratio of revenue,ASSUMPTION,FY2026E,0.011,0.011,0.011,FY2025 recurring 7.9 = 1.1% of revenue (S1 p.13); 9M split not disclosed
+smb_growth,SMB revenue growth (constant currency),ratio,ASSUMPTION,FY2027E,-0.04,-0.01,0.02,SMB ARR -3.7% cc at Q3 2026; churn stabilising (Q3 p.6)
+smb_growth,SMB revenue growth (constant currency),ratio,ASSUMPTION,FY2028E,-0.02,0.01,0.03,
+smb_growth,SMB revenue growth (constant currency),ratio,ASSUMPTION,FY2029E,-0.01,0.02,0.04,
+smb_growth,SMB revenue growth (constant currency),ratio,ASSUMPTION,FY2030E,0.00,0.02,0.04,
+smb_growth,SMB revenue growth (constant currency),ratio,ASSUMPTION,FY2031E,0.00,0.02,0.04,
+ent_growth,Enterprise revenue growth (constant currency),ratio,ASSUMPTION,FY2027E,0.03,0.07,0.10,Enterprise revenue +5.5% cc and ARR +6.7% cc in Q3 2026 (Q3 p.5)
+ent_growth,Enterprise revenue growth (constant currency),ratio,ASSUMPTION,FY2028E,0.05,0.09,0.12,
+ent_growth,Enterprise revenue growth (constant currency),ratio,ASSUMPTION,FY2029E,0.05,0.09,0.12,
+ent_growth,Enterprise revenue growth (constant currency),ratio,ASSUMPTION,FY2030E,0.05,0.08,0.11,
+ent_growth,Enterprise revenue growth (constant currency),ratio,ASSUMPTION,FY2031E,0.05,0.08,0.10,
+cogs_pct,Adjusted cost of sales,ratio of revenue,ASSUMPTION,,0.088,0.085,0.083,FY2025 pro forma 8.4% (S1 p.13)
+sales_pct,Sales,ratio of revenue,ASSUMPTION,,0.168,0.165,0.160,FY2025 pro forma 16.1%; Q3 2026 18%
+marketing_pct,Marketing,ratio of revenue,ASSUMPTION,,0.135,0.125,0.120,FY2025 pro forma 13.4%; Q3 2026 10.6%
+rnd_pct,Research and development,ratio of revenue,ASSUMPTION,,0.125,0.120,0.115,FY2025 pro forma 11.6%; Q3 2026 14%
+gna_pct,General and administrative,ratio of revenue,ASSUMPTION,,0.054,0.050,0.047,FY2025 pro forma 5.4%; Q3 2026 4.9%
+other_pct,"Other, incl. bad debt",ratio of revenue,ASSUMPTION,,0.010,0.015,0.015,FY2025 pro forma 0.9%
+recurring_sbc_pct,Recurring SBC (FY2027E onwards),ratio of revenue,ASSUMPTION,,0.015,0.011,0.010,FY2025 recurring 7.9 = 1.1% of revenue
+special_items_pct,"Other special items, incl. non-recurring SBC",ratio of revenue,ASSUMPTION,,0.010,0.005,0.003,FY2021-FY2025: 0.7-4.1%
+capex_pct,Capex,ratio of revenue,ASSUMPTION,,0.008,0.008,0.008,FY2023-FY2025: 0.8-0.9%
+ppe_dep_pct,PPE depreciation,ratio of revenue,ASSUMPTION,,0.007,0.007,0.007,FY2025 note (A25 p.168)
+sw_amort_pct,Software and other amortisation (excl. PPA),ratio of revenue,ASSUMPTION,,0.008,0.008,0.008,FY2025 note
+ppa_1e_annual,1E PPA amortisation run-rate,EUR m,DERIVED,,25.4,25.4,25.4,23.3 for eleven months of FY2025 annualised (A25 p.155)
+legacy_ppa_annual,Legacy PPA amortisation,EUR m,DERIVED,,6.1,6.1,6.1,FY2025 PPA 29.4 less 1E 23.3; runs off the 11.9 legacy balance
+tax_rate,Unlevered cash tax rate,ratio,ASSUMPTION,,0.30,0.30,0.30,German combined statutory rate about 30%; FY2025 effective 34.6%
+ppa_tax_deductible,Share of PPA amortisation deductible for tax,ratio,ASSUMPTION,,0.0,0.0,0.0,Share deal; editable
+deferred_rev_pct,Deferred revenue,ratio of revenue,ASSUMPTION,,0.50,0.52,0.53,FY2021-FY2025: 50.0-56.8%
+receivables_pct,Trade receivables,ratio of revenue,ASSUMPTION,,0.04,0.04,0.04,FY2021-FY2025 range
+payables_pct,Trade payables,ratio of adjusted costs,ASSUMPTION,,0.02,0.02,0.02,FY2021-FY2025 range
+lease_inflation,Lease payment and right-of-use depreciation growth,ratio,ASSUMPTION,,0.02,0.02,0.02,FY2025 lease payments 13.7 (A25 p.179)
+growth_shift,Shift to SMB and Enterprise growth in every hold year (sensitivity input),ratio,ASSUMPTION,,0,0,0,Zero in every scenario; used by the EBITDA growth sensitivity
