@@ -29,6 +29,18 @@ with sync_playwright() as p:
         t=pg.inner_text(".page-title"); exc=pg.locator('[data-testid="stException"]').count()
         nf=pg.get_by_text("Page not found").count(); nav=pg.locator('[data-testid="stSidebarNavLink"]').count()
         rec(f"module '{title}' loads", t==title and exc==0 and nf==0 and nav==9, f"title={t!r} exc={exc} nav={nav}")
+    # page header sits fully below Streamlit's fixed top bar (desktop and mobile)
+    HDR_JS = """() => { const e=document.querySelector('.eyebrow').getBoundingClientRect();
+      const h=document.querySelector('[data-testid="stHeader"]'); const hb=h?h.getBoundingClientRect().bottom:0;
+      const t=document.querySelector('.page-title').getBoundingClientRect();
+      return {gap: e.top-hb, h: e.height, order: t.top>=e.bottom-0.5}; }"""
+    for vw, vh in ((1440, 900), (390, 844)):
+        hp=b.new_page(viewport={"width":vw,"height":vh})
+        for slug,title in SLUGS:
+            hp.goto(f"{BASE}/{slug}"); hp.wait_for_selector(".eyebrow", timeout=30000); hp.wait_for_timeout(800)
+            m=hp.evaluate(HDR_JS)
+            rec(f"header fully visible below top bar at {vw}px on '{title}'", m["gap"]>=8 and m["h"]>=10 and m["order"], f"gap={m['gap']:.0f}px h={m['h']:.0f}px")
+        hp.close()
     # sidebar navigation by click
     pg.goto(BASE); pg.wait_for_selector(".page-title")
     pg.locator('[data-testid="stSidebarNavLink"]').nth(1).click(); pg.wait_for_timeout(2500)

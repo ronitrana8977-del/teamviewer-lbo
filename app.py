@@ -25,10 +25,20 @@ st.set_page_config(page_title="TeamViewer LBO Analysis", page_icon=":material/an
 
 CSS = """
 <style>
-  .block-container { padding-top: 2.2rem; max-width: 1280px; }
+  /* Streamlit's fixed top bar (stHeader) is 3.75rem tall and opaque on hosted deployments and narrow
+     screens, so the page must start below it: bar height + 1.5rem breathing space. */
+  .block-container, [data-testid="stMainBlockContainer"] { padding-top: 5.25rem !important; max-width: 1280px; }
   h1, h2, h3 { letter-spacing: -0.01em; font-weight: 600; }
-  .eyebrow { color: #8A96AB; font-size: 0.72rem; letter-spacing: 0.14em; font-weight: 600; }
-  .page-title { font-size: 1.75rem; font-weight: 600; margin: 0.15rem 0 0.25rem 0; color: #E6EAF1; }
+  .page-head { display: block; overflow: visible; margin: 0; padding: 0; }
+  .eyebrow { display: block; color: #8A96AB; font-size: 0.72rem; line-height: 1.5; letter-spacing: 0.14em;
+             font-weight: 600; margin: 0; padding: 0; overflow: visible; white-space: normal; overflow-wrap: anywhere; }
+  .page-title { font-size: 1.75rem; line-height: 1.25; font-weight: 600; margin: 0.35rem 0 0.3rem 0; color: #E6EAF1; }
+  @media (max-width: 640px) {
+    .block-container, [data-testid="stMainBlockContainer"] { padding-top: 4.75rem !important;
+                                                              padding-left: 1rem !important; padding-right: 1rem !important; }
+    .eyebrow { font-size: 0.66rem; letter-spacing: 0.1em; }
+    .page-title { font-size: 1.45rem; }
+  }
   .page-summary { color: #AEB8C9; margin-bottom: 1.1rem; }
   .rule { border-top: 1px solid #24314A; margin: 0.4rem 0 1.4rem 0; }
   .kpi-card { background: #131E33; border: 1px solid #24314A; border-radius: 4px; padding: 14px 16px; height: 100%; }
@@ -50,9 +60,9 @@ CSS = """
 
 def page_header(module: Module) -> None:
     st.markdown(
-        f'<div class="eyebrow">{APP_TITLE} &nbsp;·&nbsp; MODULE {module.number} OF {len(MODULES)}</div>'
+        f'<div class="page-head"><div class="eyebrow">{APP_TITLE} &nbsp;·&nbsp; MODULE {module.number} OF {len(MODULES)}</div>'
         f'<div class="page-title">{module.title}</div>'
-        f'<div class="page-summary">{module.summary}</div>'
+        f'<div class="page-summary">{module.summary}</div></div>'
         '<div class="rule"></div>',
         unsafe_allow_html=True,
     )

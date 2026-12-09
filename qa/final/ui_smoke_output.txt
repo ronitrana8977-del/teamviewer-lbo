@@ -7,6 +7,24 @@ PASS module 'Debt Schedule' loads | title='Debt Schedule' exc=0 nav=9
 PASS module 'LBO Returns' loads | title='LBO Returns' exc=0 nav=9
 PASS module 'Sensitivity Analysis' loads | title='Sensitivity Analysis' exc=0 nav=9
 PASS module 'Investment Committee Summary' loads | title='Investment Committee Summary' exc=0 nav=9
+PASS header fully visible below top bar at 1440px on 'Deal Dashboard' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Company Financials' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Operating Model' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Transaction Assumptions' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Sources & Uses' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Debt Schedule' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'LBO Returns' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Sensitivity Analysis' | gap=40px h=17px
+PASS header fully visible below top bar at 1440px on 'Investment Committee Summary' | gap=40px h=17px
+PASS header fully visible below top bar at 390px on 'Deal Dashboard' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Company Financials' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Operating Model' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Transaction Assumptions' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Sources & Uses' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Debt Schedule' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'LBO Returns' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Sensitivity Analysis' | gap=32px h=16px
+PASS header fully visible below top bar at 390px on 'Investment Committee Summary' | gap=32px h=16px
 PASS sidebar click navigates to Company Financials
 PASS tab 'Income statement' renders tables | grids rowcounts=['21', '8']
 PASS tab 'Income statement' source links are official PDFs | 5 links
@@ -87,4 +105,4 @@ PASS Sensitivity tab 'Operating scenarios' shows IRR and MOIC grids | grids=4
 PASS IC Summary renders all 12 sections and the hypothetical disclaimer
 PASS no JavaScript errors
 
-88/88 UI checks passed
+106/106 UI checks passed

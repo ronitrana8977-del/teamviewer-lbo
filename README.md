@@ -51,7 +51,7 @@ LINKCHECK=1 pytest tests/        # also fetch every source link and confirm it i
 
 # Browser smoke test of all nine modules (app must be running on port 8501)
 pip install playwright
-CHROME_PATH=/path/to/chrome python tests/ui_smoke.py      # 88 checks; SCREENSHOT_DIR=... saves screenshots
+CHROME_PATH=/path/to/chrome python tests/ui_smoke.py      # 106 checks; SCREENSHOT_DIR=... saves screenshots
 ```
 
 Results of the final run are in `qa/final/`.
